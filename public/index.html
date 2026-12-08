@@ -494,7 +494,11 @@
 
     const bubble = document.createElement("div");
     bubble.className = "bubble";
-    bubble.textContent = text;
+    if (role === "assistant") {
+      appendFormattedText(bubble, text);
+    } else {
+      bubble.textContent = text;
+    }
 
     wrap.appendChild(label);
     wrap.appendChild(bubble);
@@ -503,6 +507,21 @@
 
     scrollToBottom();
     return row;
+  }
+
+  // Setzt **fett** aus Bot-Antworten als <strong> um. Alles andere bleibt reiner Text (kein innerHTML).
+  function appendFormattedText(target, text) {
+    const parts = String(text || "").split(/\*\*([^*\n][^*]*?)\*\*/);
+    parts.forEach((part, index) => {
+      if (!part) return;
+      if (index % 2 === 1) {
+        const strong = document.createElement("strong");
+        strong.textContent = part;
+        target.appendChild(strong);
+      } else {
+        target.appendChild(document.createTextNode(part));
+      }
+    });
   }
 
   function addTyping() {
