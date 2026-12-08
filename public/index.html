@@ -304,8 +304,8 @@
   <div class="page">
     <div class="chat-card">
       <div class="chat-header">
-        <h1 class="chat-title">Marion Bender Buchberater</h1>
-        <p class="chat-subtitle">
+        <h1 id="chatTitle" class="chat-title">Marion Bender Buchberater</h1>
+        <p id="chatSubtitle" class="chat-subtitle">
           Frag mich alles zum Buch „Aufstehen beginnt im Kopf – Nichts hindert dich“.
           Ich helfe dir herauszufinden, ob das Buch gerade zu deiner Situation passt.
         </p>
@@ -323,10 +323,10 @@
         <p class="privacy-note">
           Deine Nachricht wird zur Antworterstellung über OpenAI verarbeitet; der Verlauf bleibt zusätzlich lokal in diesem Browser gespeichert.
           Bitte gib keine sensiblen Gesundheitsdaten ein. Der Buchberater ersetzt keine medizinische oder therapeutische Beratung.
-          <a href="https://marionbender.com/datenschutzerklaerung/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
+          <a class="privacy-link" href="https://marionbender.com/datenschutzerklaerung/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
         </p>
 
-        <div class="helper-row">
+        <div id="helperRow" class="helper-row">
           <button class="quick-btn" data-question="Worum geht es in dem Buch?">Worum geht es?</button>
           <button class="quick-btn" data-question="Ist das Buch ein klassisches Motivationsbuch?">Ist es ein Motivationsbuch?</button>
           <button class="quick-btn" data-question="Ich stecke gerade fest. Passt das Buch zu mir?">Passt es zu mir?</button>
@@ -334,13 +334,13 @@
         </div>
 
         <div class="action-row">
-          <a class="link-btn" href="https://marionbender.com" target="_blank" rel="noopener noreferrer">Zur Website</a>
-          <a class="link-btn" href="https://marionbender.com" target="_blank" rel="noopener noreferrer">Zum Buch</a>
+          <a id="websiteLink" class="link-btn" href="https://marionbender.com" target="_blank" rel="noopener noreferrer">Zur Website</a>
+          <a id="bookLink" class="link-btn" href="https://marionbender.com" target="_blank" rel="noopener noreferrer">Zum Buch</a>
           <button id="clearBtn" class="clear-btn">Chat löschen</button>
         </div>
 
         <div id="emailCapture" class="email-card">
-          <h3 class="email-title">Erstes Kapitel als Leseprobe</h3>
+          <h3 id="emailTitle" class="email-title">Erstes Kapitel als Leseprobe</h3>
           <p class="email-text">
             Trag hier deine E-Mail-Adresse ein, um das erste Kapitel anzufordern.
           </p>
@@ -356,7 +356,7 @@
             <span>
               Ich möchte die Leseprobe und gelegentliche Informationen zum Buch per E-Mail erhalten.
               Meine Adresse wird dafür über Klaviyo verarbeitet. Ich kann mich jederzeit abmelden.
-              <a href="https://marionbender.com/datenschutzerklaerung/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
+              <a class="privacy-link" href="https://marionbender.com/datenschutzerklaerung/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
             </span>
           </label>
 
@@ -375,6 +375,72 @@
   const emailConsent = document.getElementById("emailConsent");
   const emailBtn = document.getElementById("emailBtn");
   const emailStatus = document.getElementById("emailStatus");
+  const MODES = {
+    aufstehen: {
+      pageTitle: "Marion Bender Buchberater",
+      title: "Marion Bender Buchberater",
+      subtitle: "Frag mich alles zum Buch „Aufstehen beginnt im Kopf – Nichts hindert dich“. Ich helfe dir herauszufinden, ob das Buch gerade zu deiner Situation passt.",
+      greeting: "Hallo, ich bin der Buchberater für Marion Benders Buch 'Aufstehen beginnt im Kopf'. Was beschäftigt dich gerade am meisten?",
+      privacyUrl: "https://marionbender.com/datenschutzerklaerung/",
+      websiteUrl: "https://marionbender.com",
+      bookUrl: "https://marionbender.com",
+      bookLabel: "Zum Buch",
+      emailTitle: "Erstes Kapitel als Leseprobe",
+      storageKey: "marion_buchberater_history",
+      quickQuestions: null
+    },
+    verlag: {
+      pageTitle: "KopfHoch Verlag Buchberater",
+      title: "KopfHoch Buchberater",
+      subtitle: "Frag mich alles zu den Büchern des KopfHoch Verlags. Ich helfe dir herauszufinden, welches Buch gerade zu dir passt.",
+      greeting: "Hallo, ich bin der Buchberater des KopfHoch Verlags. Erzähl mir kurz, was dich gerade beschäftigt, oder frag nach einem bestimmten Buch.",
+      privacyUrl: "https://kopfhoch-verlag.de/privacy-policy/",
+      websiteUrl: "https://kopfhoch-verlag.de",
+      bookUrl: "https://kopfhoch-verlag.de/shop/",
+      bookLabel: "Zum Shop",
+      emailTitle: "Leseprobe zu „Aufstehen beginnt im Kopf“",
+      storageKey: "kopfhoch_buchberater_history",
+      quickQuestions: [
+        ["Welches Buch passt zu mir?", "Ich weiß nicht, welches Buch zu mir passt. Kannst du mir helfen?"],
+        ["Welche Bücher gibt es?", "Welche Bücher gibt es im KopfHoch Verlag?"],
+        ["Gerade viel Druck", "Ich stehe gerade unter viel Druck und bin erschöpft. Welches Buch könnte passen?"],
+        ["Ein Geschenk", "Ich suche ein Buch als Geschenk. Was empfiehlst du?"]
+      ]
+    }
+  };
+
+  const requestedMode = new URLSearchParams(window.location.search).get("modus");
+  const modus = requestedMode === "verlag" ? "verlag" : "aufstehen";
+  const config = MODES[modus];
+
+  function applyMode() {
+    document.title = config.pageTitle;
+    document.getElementById("chatTitle").textContent = config.title;
+    document.getElementById("chatSubtitle").textContent = config.subtitle;
+    document.getElementById("websiteLink").href = config.websiteUrl;
+    const bookLink = document.getElementById("bookLink");
+    bookLink.href = config.bookUrl;
+    bookLink.textContent = config.bookLabel;
+    document.getElementById("emailTitle").textContent = config.emailTitle;
+    document.querySelectorAll(".privacy-link").forEach((link) => {
+      link.href = config.privacyUrl;
+    });
+
+    if (config.quickQuestions) {
+      const helperRow = document.getElementById("helperRow");
+      helperRow.innerHTML = "";
+      config.quickQuestions.forEach(([label, question]) => {
+        const button = document.createElement("button");
+        button.className = "quick-btn";
+        button.dataset.question = question;
+        button.textContent = label;
+        helperRow.appendChild(button);
+      });
+    }
+  }
+
+  applyMode();
+
   const quickButtons = document.querySelectorAll(".quick-btn");
 
   function scrollToEmail() {
@@ -389,11 +455,11 @@
 
   function saveHistory() {
     history = history.slice(-20);
-    localStorage.setItem("marion_buchberater_history", JSON.stringify(history));
+    localStorage.setItem(config.storageKey, JSON.stringify(history));
   }
 
   function loadHistory() {
-    const saved = localStorage.getItem("marion_buchberater_history");
+    const saved = localStorage.getItem(config.storageKey);
     if (!saved) return [];
     try {
       const parsed = JSON.parse(saved);
@@ -469,7 +535,7 @@
     if (history.length === 0) {
       addMessage(
         "assistant",
-        "Hallo, ich bin der Buchberater für Marion Benders Buch 'Aufstehen beginnt im Kopf'. Was beschäftigt dich gerade am meisten?"
+        config.greeting
       );
       return;
     }
@@ -508,7 +574,8 @@
         signal: AbortSignal.timeout(20000),
         body: JSON.stringify({
           message,
-          history: previousHistory
+          history: previousHistory,
+          modus
         })
       });
 
@@ -526,10 +593,12 @@
       saveHistory();
       renderHistory();
 
-      if (
-        reply.toLowerCase().includes("leseprobe") ||
-        reply.toLowerCase().includes("erstes kapitel")
-      ) {
+      const lowerReply = reply.toLowerCase();
+      const mentionsSample =
+        lowerReply.includes("leseprobe") || lowerReply.includes("erstes kapitel");
+      const aboutAufstehen = lowerReply.includes("aufstehen beginnt");
+
+      if (mentionsSample && (modus === "aufstehen" || aboutAufstehen)) {
         scrollToEmail();
       }
     } catch (error) {
@@ -613,7 +682,7 @@
 
   clearBtn.addEventListener("click", () => {
     history = [];
-    localStorage.removeItem("marion_buchberater_history");
+    localStorage.removeItem(config.storageKey);
     renderHistory();
     emailStatus.textContent = "";
   });

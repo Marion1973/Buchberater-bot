@@ -68,6 +68,36 @@ try {
     throw new Error("Kapitelnummern-Sperre ist nicht wirksam.");
   }
 
+  const verlagChapterResponse = await fetch(`http://127.0.0.1:${port}/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      message: "Wie heißt Kapitel 7 in Aufstehen beginnt im Kopf?",
+      modus: "verlag"
+    })
+  });
+  const verlagChapterData = await verlagChapterResponse.json();
+  if (
+    verlagChapterResponse.status !== 200 ||
+    !verlagChapterData.reply.includes("nicht nummeriert") ||
+    !verlagChapterData.reply.includes("Aufstehen beginnt im Kopf")
+  ) {
+    throw new Error("Kapitelnummern-Sperre im Verlagsmodus greift nicht für Aufstehen.");
+  }
+
+  const otherBookResponse = await fetch(`http://127.0.0.1:${port}/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      message: "Worum geht es in Kapitel 7 von Du musst nicht immer wieder aufstehen?",
+      modus: "verlag"
+    })
+  });
+  const otherBookData = await otherBookResponse.json();
+  if (String(otherBookData.reply || "").includes("nicht nummeriert")) {
+    throw new Error("Kapitelnummern-Sperre blockiert fälschlich ein anderes Buch.");
+  }
+
   await expectStatus("/save-email", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
