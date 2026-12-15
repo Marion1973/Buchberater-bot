@@ -1,7 +1,9 @@
 # Social-Media-Marketingkonzept KopfHoch Verlag
 ### Facebook · Instagram · LinkedIn – Vermarktung der Bücher im eigenen Shop (marionbender.com)
 
-Stand: 31.07.2026
+Stand: 31.07.2026 · Rollen-Prüfung: 15.12.2026 (Kennzahlen und Kanaldaten unverändert vom 31.07.2026)
+
+> **Rollen-Prüfung (15.12.2026):** Dieses Dokument wurde darauf geprüft, **wer** in jedem Kanal und jeder Content-Säule spricht: **Werner** (eigene Stimme), **Marion** (eigene Stimme) oder **KopfHoch Verlag** (Verlagskommunikation). Die verbindliche Zuordnung steht im neuen **Abschnitt 2a**. Stellen, an denen sich Stimmen bisher vermischt haben, sind mit **⚠️ Stimmen-Check** markiert und korrigiert oder als offene Frage in Abschnitt 17 übernommen. Es wurden keine neuen Fakten, Zahlen oder biografischen Angaben ergänzt.
 
 **Abgrenzung:** Dieses Konzept behandelt ausschließlich die **Verlagsmarke KopfHoch Verlag** (Eigentümer: Werner Zimmer) und die Vermarktung der Bücher im eigenen Shop. Marion Bender ist die **Autorin** des Buchs „Aufstehen beginnt im Kopf" und liefert als solche die Geschichten/Inhalte – sie hat jedoch für ihre Tätigkeit als **Rednerin** ein eigenes, separates Marketingkonzept. Vortragsbuchungen, Redner:innen-Positionierung und alles, was ihre persönliche Sprecherinnen-Marke betrifft, sind hier bewusst **nicht** Gegenstand; wo die frühere Fassung dieses Dokuments LinkedIn über eine Redner-Funnel-Logik begründet hatte, wurde das entsprechend korrigiert (siehe Abschnitt 7).
 
@@ -24,12 +26,13 @@ Offen bleibt weiterhin die Verifizierung der bestehenden Social-Media-Profile (F
 ### 1.1 Verlag: Fakten aus dem Impressum
 - **KopfHoch Verlag**, Lindenbachstr. 20, 35641 Schöffengrund. Betrieben als Einzelunternehmen/Kleingewerbe (§ 19 UStG, keine USt-ID ausgewiesen).
 - Inhaltlich verantwortlich und vertretungsberechtigt: **Werner Zimmer** (Kontakt: kontakt@kopfhoch-verlag.de, Tel. +49 1573 5777367).
-- Marion Bender ist die Autorin und das Gesicht der Marke, Werner Zimmer führt den Verlag als Unternehmer. Für Social Media heißt das: **Marion Bender ist die Stimme/Person vor der Kamera, KopfHoch Verlag der geschäftliche Rahmen** – Content sollte konsequent aus Marions Ich-Perspektive erzählt werden, auch wenn Unternehmensseiten im Namen des Verlags laufen.
+- Der KopfHoch Verlag veröffentlicht ausschließlich Werke von **Marion Bender** und **Werner Zimmer**. Werner Zimmer führt den Verlag als Inhaber und ist zugleich selbst Autor; Marion Bender ist Autorin von „Aufstehen beginnt im Kopf" und Moderatorin des Podcasts.
+- ⚠️ **Stimmen-Check (korrigiert):** Die frühere Fassung empfahl, Content „konsequent aus Marions Ich-Perspektive" zu erzählen – und zwar über die Profile von Werner Zimmer. Das vermischt zwei Stimmen: Leser:innen sehen Werners Namen, lesen aber Marions „Ich". Diese Empfehlung ist gestrichen. Es gelten **drei getrennte Stimmen** (Werner, Marion, KopfHoch Verlag), siehe Abschnitt 2a.
 
 ### 1.2 Markenversprechen laut Website
 - Positionierung: **„Ehrliche Impulse für schwere Tage"** – ausdrücklich gegen oberflächliche Plattitüden, warm, mit Humor, ohne Herablassung, „auf Augenhöhe".
 - Vier-Stufen-Markenphilosophie, die sich hervorragend als Customer-Journey/Content-Rahmen eignet: **Ankommen → Halt finden → Kraft sammeln → Weitergehen**. Empfehlung: diese vier Stufen als thematisches Grundraster für Redaktionsplan und Funnel nutzen (siehe Abschnitt 4.1).
-- Gründungsgeschichte: Marion Bender, geboren mit beidseitiger Lippen-Gaumen-Fehlbildung, nach Reitunfall zunächst als dauerhaft bewegungsunfähig prognostiziert – hat seither wieder Mobilität zurückgewonnen und tritt heute als Rednerin auf. Diese Ärzte-Prognose-widerlegt-Erzählung ist ein starker, bereits von der Website selbst kommunizierter Aufhänger.
+- Gründungsgeschichte (so auf der Website kommuniziert): Marion Bender, geboren mit beidseitiger Lippen-Gaumen-Fehlbildung, nach Reitunfall zunächst als dauerhaft bewegungsunfähig prognostiziert – hat seither wieder Mobilität zurückgewonnen und tritt heute als Rednerin auf. Diese Ärzte-Prognose-widerlegt-Erzählung ist ein starker, bereits von der Website selbst kommunizierter Aufhänger. ⚠️ **Stimmen-Check:** Das ist Marions Lebensgeschichte. In Ich-Form erzählt sie nur Marion selbst (Originalton, Buchauszug oder von ihr freigegebener Text). Der Verlag darf sie in der dritten Person aufgreifen, Werner nicht als eigene Geschichte.
 
 ### 1.3 Vollständiges Produktsortiment (Shop)
 Der Shop verkauft **sieben Produkte** – deutlich mehr als nur das eine Buch, das für die Social-Media-Planung berücksichtigt werden muss:
@@ -46,7 +49,8 @@ Der Shop verkauft **sieben Produkte** – deutlich mehr als nur das eine Buch, d
 
 - Zahlungsarten: „Direkt vom Verlag · Sichere Zahlung mit PayPal & Kreditkarte".
 - Social Proof im Shop: **★★★★½ 4,5 · 12 Rezensionen bei Amazon** (als Referenz nutzbar, aber nicht als Zitatquelle erfinden – nur mit Verlinkung/Screenshot der echten Amazon-Bewertung verwenden).
-- **Auffällig:** *„Menschen kaufen keine Tricks – 30 ehrliche Conversion-Hebel"* passt thematisch (Marketing/Conversion) nicht zum sonstigen Mutmacher-Programm. Autor:in und Zielgruppe dieses Titels sind ungeklärt – vor Bewerbung auf Social Media unbedingt beim Verlag klären, wer dahintersteht und ob es ein eigenes B2B-Publikum (z. B. auf LinkedIn) anspricht (siehe Abschnitt 17).
+- **Auffällig:** *„Menschen kaufen keine Tricks – 30 ehrliche Conversion-Hebel"* passt thematisch (Marketing/Conversion) nicht zum sonstigen Mutmacher-Programm. Da der Verlag nur Werke von Marion Bender und Werner Zimmer veröffentlicht, stammt der Titel von einem der beiden – in diesem Dokument ist aber nicht festgehalten, von wem. Vor Bewerbung klären, wer Autor:in ist und ob der Titel ein eigenes B2B-Publikum (z. B. auf LinkedIn) anspricht (siehe Abschnitt 17).
+- ⚠️ **Stimmen-Check:** Für **jeden** der sieben Titel muss feststehen, von wem er ist, denn daraus folgt, wer ihn in eigener Stimme empfehlen darf. Gesichert ist laut `book-knowledge.js` nur „Aufstehen beginnt im Kopf" (Marion Bender). Für „365 Tage Mut", „Mut, Freude & Sinn", „31 Strategien für mehr Selbstvertrauen" und „Menschen kaufen keine Tricks" ist die Autorschaft hier nicht dokumentiert (siehe Abschnitt 17). Bis dahin werden diese Titel nur in der **Verlagsstimme** vorgestellt.
 - **Konsequenz für die Strategie:** Cross-Selling einbauen – z. B. „365 Tage Mut" als Tages-Content-Quelle für Instagram-Stories, „Mut, Freude & Sinn" als Arbeitsbuch-Workshop-Content, Bundle-Hinweis in Kaufabsicht-Posts statt nur Einzeltitel zu bewerben.
 
 ### 1.4 Content-Infrastruktur: Blog & Podcast (bislang ungenutzter Hebel für Social Media)
@@ -57,6 +61,7 @@ Der Shop verkauft **sieben Produkte** – deutlich mehr als nur das eine Buch, d
   - „Freude, Mut und Sinn – warum du alle drei brauchst, um wirklich zu leben" (16.06.2026)
   - „Was wirklich passiert, wenn du 365 Tage lang mutig bist" (08.06.2026, Kategorie *Innere Stärke & Neustart*)
   - „Aufstehen, wenn man eigentlich liegen bleiben will" (08.06.2026, Kategorie *Innere Stärke & Neustart*)
+  - ⚠️ **Stimmen-Check:** Bei den Blogartikeln ist hier nicht festgehalten, wer sie geschrieben hat (außer dem Interview mit Marion). Die Zweitverwertung muss in der Stimme der Person laufen, die den Artikel geschrieben hat, oder als Verlagshinweis.
   - Jeder Blogartikel sollte künftig automatisch in mindestens einen Facebook-Post, ein LinkedIn-Post (Auszug/These) und eine Instagram-Carousel-Zusammenfassung übersetzt werden.
 - **Lead-Magnet:** kostenloses PDF des ersten Kapitels per E-Mail-Anmeldung (unverbindlich) – deckt sich mit der in `book-knowledge.js` beschriebenen Leseprobe.
 - **Geplant laut Website:** Online-Kurse („Kurse in Planung") – mittelfristig relevant für LinkedIn-B2B-Content und Instagram-Launch-Kampagnen.
@@ -77,7 +82,7 @@ Die Website selbst weist bislang **keine Social-Media-Links** aus (weder Header 
 - **Link-Hub `werner62.bio.link` prüfen und optimieren**, damit er konsistent zu Shop, Leseprobe und Podcast führt (zentraler Umschlagpunkt für alle drei Kanäle, siehe Funnel in Abschnitt 10).
 - Auf LinkedIn ist mit 793 Follower:innen noch am meisten Luft nach oben – konsistent mit der in Abschnitt 7 beschriebenen B2B-Ausrichtung, die eher langsameres, gezieltes Wachstum erwartet als Instagram.
 
-Diese Kanäle sollten außerdem im Footer/Header der Website verlinkt werden, sobald final entschieden ist, ob dauerhaft über Werner Zimmers Profile gepostet wird oder zusätzlich dedizierte Unternehmensseiten „KopfHoch Verlag" entstehen (z. B. für Facebook-/Instagram-Ads, die eine Seite statt eines Profils voraussetzen können, siehe Abschnitt 12). Zur Erinnerung: Marion Benders eigene, davon unabhängige Social-Profile gehören zu ihrem separaten Redner:innen-Marketing (siehe Abgrenzung oben) und sind hier nicht Gegenstand.
+Diese Kanäle sollten außerdem im Footer/Header der Website verlinkt werden, sobald final entschieden ist, ob dauerhaft über Werner Zimmers Profile gepostet wird oder zusätzlich dedizierte Unternehmensseiten „KopfHoch Verlag" entstehen (z. B. für Facebook-/Instagram-Ads, die eine Seite statt eines Profils voraussetzen können, siehe Abschnitt 12). ⚠️ **Stimmen-Check:** Alle drei Kanäle laufen unter Werners Namen. Damit ist **Werner der Absender**, auch wenn ein Beitrag Verlags- oder Marion-Inhalte transportiert. Wie die drei Stimmen auf diesen Profilen auseinandergehalten werden, regelt Abschnitt 2a. Zur Erinnerung: Marion Benders eigene, davon unabhängige Social-Profile gehören zu ihrem separaten Redner:innen-Marketing (siehe Abgrenzung oben) und sind hier nicht Gegenstand.
 
 ### 1.6 Performance-Insights der letzten 28–30 Tage (per Screenshot verifiziert)
 
@@ -93,16 +98,16 @@ Diese Kanäle sollten außerdem im Footer/Header der Website verlinkt werden, so
 - Reichweiten-Mix: 43,7 % Follower, 56,3 % Nicht-Follower – der Content erreicht überwiegend neue Menschen (gut für Discovery)
 - **Netto-Follower: -33** – trotz wachsender Aufrufe verliert der Account im Beobachtungszeitraum mehr Follower, als er gewinnt. Das widerspricht der reinen Reichweiten-Perspektive und sollte vorrangig angegangen werden (z. B. klarere „Folgen"-Call-to-Action am Reel-Ende, konsequentere Ausrichtung an den Content-Säulen statt Alltagsschnappschüssen)
 - Einzelbeiträge zeigen niedrige Interaktion im Verhältnis zu den Aufrufen: z. B. 335 Aufrufe bei 1 Like/2 Kommentaren, 161 Aufrufe bei 2 Likes, 72 Aufrufe bei 5 Likes/1 Kommentar
-- **Bestperformer im aktuellen Batch:** ein Foto von Marion Bender auf der Bühne („Der erste Schritt") mit 328 Aufrufen – deutlich mehr als parallel geteilte private Alltagsfotos (Himmel, Bäume, Strand-Selfies: 25–88 Aufrufe)
+- **Bestperformer im aktuellen Batch:** ein Foto von Marion Bender auf der Bühne („Der erste Schritt") mit 328 Aufrufen – deutlich mehr als parallel geteilte private Alltagsfotos (Himmel, Bäume, Strand-Selfies: 25–88 Aufrufe). ⚠️ **Stimmen-Check:** Bühnenfotos zeigen Marion als Rednerin und berühren damit ihr separates Redner:innen-Marketing. Ob und wie der Verlag sie nutzt, sollte mit Marion abgestimmt werden (Abschnitt 17).
 - Content-Mix aktuell **nicht konsequent** an den Content-Säulen (Abschnitt 4) ausgerichtet: neben klar markenbezogenem Content (Podcast-Teaser, Buchzitat-Handschrift, Bühnenfoto, ein Zitat zu Pferden aus Marions Geschichte) laufen auch generische private Schnappschüsse ohne erkennbaren Buch-/Verlagsbezug mit
 
 **Konsequenz:** Die klar markenbezogenen Beiträge performen sichtbar besser als die generischen Alltagsfotos – das bestätigt die Content-Säulen 1–2 („… beginnt im Kopf"-Reihe, ehrliche Lebensgeschichte) und 6 (Podcast-Repurposing) als die vielversprechendsten Formate und liefert ein starkes Argument, den Redaktionsplan (Abschnitt 8) konsequent statt ad hoc umzusetzen.
 
 ---
 
-## 2. Markenstimme (Brand Voice) – verbindlich für alle Kanäle
+## 2. Gemeinsame Leitplanken (gelten für alle drei Stimmen)
 
-Übernommen direkt aus den Anweisungen für den Buchberater, damit Website, Chatbot und Social Media wie **eine Stimme** wirken:
+Übernommen direkt aus den Anweisungen für den Buchberater. ⚠️ **Stimmen-Check (korrigiert):** Die frühere Fassung leitete daraus ab, dass Website, Chatbot und Social Media wie **eine** Stimme wirken sollen. Das stimmt nur für die Leitplanken unten (Haltung, Verbote, Faktentreue, Krise, Datenschutz). Der **Ton** unterscheidet sich je nachdem, wer spricht – siehe Abschnitt 2a.
 
 | Dimension | Regel |
 |---|---|
@@ -115,7 +120,48 @@ Diese Kanäle sollten außerdem im Footer/Header der Website verlinkt werden, so
 | Krisensensibilität | Bei Hinweisen auf Suizidgedanken/akute Krise in Kommentaren: kein Verkaufsgespräch, kein Buch als „Lösung" anbieten, stattdessen ruhig auf Notruf 112 und TelefonSeelsorge (0800 1110111 / 0800 1110222 / 116 123) verweisen. |
 | Datenschutz | Nie behaupten, Daten würden „nicht an Dritte weitergegeben" – bei Rückfragen sachlich auf OpenAI (Chat) und Klaviyo (E-Mail) verweisen. |
 
-**Konsequenz für Social Media:** Keine reißerischen Hooks à la „Dieses eine Geheimnis verändert dein Leben", keine Verkaufsdruck-Countdowns, keine Stock-Foto-Motivationssprüche. Stattdessen: echte Auszüge, ehrliche Fragen, Ich-Perspektive der Autorin, ruhige Bildsprache.
+**Konsequenz für Social Media:** Keine reißerischen Hooks à la „Dieses eine Geheimnis verändert dein Leben", keine Verkaufsdruck-Countdowns, keine Stock-Foto-Motivationssprüche. Stattdessen: echte Auszüge, ehrliche Fragen, eine klar erkennbare Stimme pro Beitrag, ruhige Bildsprache.
+
+---
+
+## 2a. Wer spricht? Rollen und Stimmen (verbindlich)
+
+### Die drei Stimmen
+
+| Stimme | Ton | Spricht über | Darf nicht |
+|---|---|---|---|
+| **Werner** (Ich-Form) | ehrlich, direkt, humorvoll, gelegentlich kritisch; konkrete Alltagssituationen; „du" auf Augenhöhe | eigene Gedanken und Impulse, eigene Werke, Blick als Verleger | in Marions Ich-Form schreiben; Marions Erlebnisse als eigene erzählen; erfundene persönliche Erlebnisse |
+| **Marion** (Ich-Form) | warm, persönlich, emotional, nahbar, leise stark | ihre Lebensgeschichte, ihr Buch, ihren Podcast | von anderen in ihrem Namen formuliert werden, ohne dass sie den Text freigibt |
+| **KopfHoch Verlag** (Verlag spricht) | klar, menschlich, unverwechselbar, ohne Werbefloskeln | Bücher, E-Books, Podcast, Leseprobe, Shop, Einblicke in Themen der Veröffentlichungen | persönliche Erlebnisse in Ich-Form; Marion oder Werner Worte in den Mund legen |
+
+**Grundregeln**
+1. **Eine Stimme pro Beitrag.** Wechselt ein Beitrag die Stimme (z. B. Werner kündigt eine Podcastfolge an und zitiert Marion), wird das Zitat ausdrücklich als Marions Wort gekennzeichnet („Marion Bender im Podcast: …").
+2. **Marion-Inhalte nur im Original.** Auf Werners Profilen erscheint Marion nur mit eigenem Material: Podcast-Ausschnitte, Buchzitate mit Quelle, eigene Videos oder von ihr freigegebene Texte.
+3. **Der Absender ist sichtbar.** Alle drei Kanäle laufen unter Werners Namen. Verlagsbeiträge darauf müssen als Verlagsinhalt erkennbar sein (z. B. Produkt im Mittelpunkt, Signatur „– KopfHoch Verlag"), damit sie nicht wie Werners persönliche Meinung wirken.
+4. **Im Zweifel Verlagsstimme.** Ist nicht klar, wessen Stimme ein Thema braucht, wird es in der Verlagsstimme formuliert oder vorher geklärt.
+
+### Zuordnung je Kanal
+
+Alle drei Kanäle sind **Werners persönliche Profile** (Abschnitt 1.5). Absender ist also immer Werner; die Stimmen verteilen sich so:
+
+| Kanal | Hauptstimme | Zweite Stimme | Marion |
+|---|---|---|---|
+| Facebook (wernerzimmer62) | Werner | Verlag (Produkt-, Podcast-, Leseprobe-Hinweise) | nur Originalmaterial, gekennzeichnet |
+| Instagram (wernerzimmer62) | Werner | Verlag (Zitatkarten aus Büchern, Shop, Highlights) | nur Originalmaterial (Podcast-Clips, Buchzitate, eigene Videos) |
+| LinkedIn (Werner Zimmer) | Werner als Verleger | Verlag (Titel im Kontext betrieblicher Gesundheitsförderung) | nur Originalmaterial, gekennzeichnet |
+| Ggf. künftige Unternehmensseiten „KopfHoch Verlag" | Verlag | – | nur Originalmaterial, gekennzeichnet |
+
+### Zuordnung je Content-Säule (Abschnitt 4)
+
+| Säule | Wer spricht | Hinweis |
+|---|---|---|
+| 1. „… beginnt im Kopf"-Reihe | **Verlag** (Zitatkarte mit Buchzitat, Quelle Marion Bender) oder **Marion** (eigenes Reel) | Die Reihe beruht auf Marions Abschnittstiteln. Werner schreibt dazu keine eigenen Impulse unter diesem Label. |
+| 2. Ehrliche Lebensgeschichte | **Marion** | Ausschließlich Originalton, Buchauszug oder freigegebener Text. Der Verlag darf in dritter Person darauf hinweisen. |
+| 3. Fragen statt Antworten | **Werner** | Werners Community auf Werners Profilen. Fragen zu Marions Geschichte nur als Verlagsbeitrag mit Bezug zum Buch. |
+| 4. Hinter den Kulissen | **aufgeteilt:** Verlagsalltag → **Werner/Verlag**; Marions Alltag und Tiere → **Marion** | Marions Privatleben nur mit ihrem Material und ihrer Zustimmung. |
+| 5. Shop & Leseprobe | **Verlag** | |
+| 6. Podcast & Blog Repurposing | Podcast-Ausschnitte → **Marion** (O-Ton); Ankündigung → **Verlag** oder **Werner**; Blog → Stimme der Person, die den Artikel geschrieben hat | |
+| 7. *(Vorschlag, neu)* Werners Impulse | **Werner** | Siehe Abschnitt 4. |
 
 ---
 
@@ -136,14 +182,15 @@ Personalabteilungen, Gesundheitsmanagement, Reha-Einrichtungen, Selbsthilfegrupp
 
 ## 4. Content-Säulen
 
-Sechs wiederkehrende Säulen, jede mit klarem Verhältnis zwischen Storytelling und Verkauf (Richtwert: 80 % Wert/Beziehung, 20 % Verkauf/CTA):
+Sechs wiederkehrende Säulen plus ein Vorschlag für eine siebte, jede mit klarem Verhältnis zwischen Storytelling und Verkauf (Richtwert: 80 % Wert/Beziehung, 20 % Verkauf/CTA). Wer in welcher Säule spricht, steht in Abschnitt 2a.
 
-1. **„… beginnt im Kopf"-Reihe** – Kurzimpulse zu einem Gliederungsthema (z. B. Zuversicht, Heimat, Hoffnung) als Zitatkarte oder 30-Sekunden-Reel. Keine Kapitelnummern nennen, nur Themen.
-2. **Ehrliche Lebensgeschichte** – Auszüge/Nacherzählungen einzelner Stationen (Unfall, Reha, Rückkehr ins Berufsleben, Pferde/Kutschfahren) – immer als „das ist ein Ausschnitt, nicht das ganze Buch" gekennzeichnet.
-3. **Fragen statt Antworten** – Community-Posts, die zum Dialog einladen („Was hat dir geholfen, als du dich selbst aufgeben wolltest?"), ohne Druck, ohne Therapieanspruch.
-4. **Hinter den Kulissen** – Autorin im Alltag, Tiere – macht Marion Bender als Person greifbar und schafft Vertrauen in den Verlag und das Buch (nicht zu verwechseln mit ihrem separaten Redner:innen-Marketing).
-5. **Shop & Leseprobe** – klar gekennzeichnete Verkaufs-/Aktionsposts: Leseprobe anfordern, Buch bestellen, Bundle/Cross-Selling zwischen den sieben Produkten, Rezensionen zeigen. Bewusst dosiert, nie „aggressiv verkaufend" (siehe Abschnitt 2).
-6. **Podcast & Blog Repurposing** – wöchentliche Podcast-Folge und monatliche Blogartikel als Rohmaterial für alle drei Kanäle (Details siehe 4.2).
+1. **„… beginnt im Kopf"-Reihe** *(Verlag oder Marion)* – Kurzimpulse zu einem Gliederungsthema (z. B. Zuversicht, Heimat, Hoffnung) als Zitatkarte oder 30-Sekunden-Reel. Keine Kapitelnummern nennen, nur Themen.
+2. **Ehrliche Lebensgeschichte** *(nur Marion)* – Auszüge/Nacherzählungen einzelner Stationen (Unfall, Reha, Rückkehr ins Berufsleben, Pferde/Kutschfahren) – immer als „das ist ein Ausschnitt, nicht das ganze Buch" gekennzeichnet.
+3. **Fragen statt Antworten** *(Werner)* – Community-Posts, die zum Dialog einladen („Was hat dir geholfen, als du dich selbst aufgeben wolltest?"), ohne Druck, ohne Therapieanspruch.
+4. **Hinter den Kulissen** *(aufgeteilt)* – Verlagsalltag (wie ein Buch oder eine Podcastfolge entsteht) in Werners oder der Verlagsstimme; Autorin im Alltag, Tiere – macht Marion Bender als Person greifbar und schafft Vertrauen in den Verlag und das Buch (nicht zu verwechseln mit ihrem separaten Redner:innen-Marketing). ⚠️ **Stimmen-Check:** Marions Alltag auf Werners Profilen nur mit ihrem eigenen Material und ihrer Zustimmung.
+5. **Shop & Leseprobe** *(Verlag)* – klar gekennzeichnete Verkaufs-/Aktionsposts: Leseprobe anfordern, Buch bestellen, Bundle/Cross-Selling zwischen den sieben Produkten, Rezensionen zeigen. Bewusst dosiert, nie „aggressiv verkaufend" (siehe Abschnitt 2).
+6. **Podcast & Blog Repurposing** *(Marion im O-Ton; Ankündigung Verlag oder Werner)* – wöchentliche Podcast-Folge und monatliche Blogartikel als Rohmaterial für alle drei Kanäle (Details siehe 4.2).
+7. *(Vorschlag, neu)* **Werners Impulse** *(Werner)* – ⚠️ **Stimmen-Check:** Die frühere Fassung hatte keine Säule für Werners eigene Stimme, obwohl alle drei Kanäle seine Profile sind und auf Instagram bereits ein Highlight „Tagesimpulse" existiert. Vorschlag: kurze Impulse und Postings in Werners Stimme (ehrlich, direkt, humorvoll, mit konkreter Alltagssituation). Ob die bestehenden Reels zu Themen wie „Voller Kalender, erfülltes Leben?" oder „Multitasking oder mehrfaches Halbmachen?" bereits in diese Säule gehören, ist hier nicht dokumentiert (Abschnitt 17).
 
 ### 4.1 Vier-Stufen-Framework als Redaktions- und Funnel-Raster
 
@@ -160,8 +207,8 @@ Die von der Website selbst kommunizierte Markenphilosophie **Ankommen → Halt f
 
 Aktuell werden Podcast (jeden Freitag neue Folge) und Blog (1–2×/Monat) **nicht** auf Social Media zweitverwertet – das ist der schnellste Hebel, um die Postingfrequenz ohne komplett neue Produktion zu erhöhen:
 
-- **Jede Podcast-Folge** liefert: 1 Audiogramm/Reel mit dem stärksten 30-Sekunden-Zitat (Instagram/Facebook), 1 LinkedIn-Textpost mit der zentralen These der Folge, 1 Story-Serie mit 3 Kernaussagen.
-- **Jeder Blogartikel** liefert: 1 Instagram-Carousel mit den 3–5 Kernpunkten, 1 Facebook-Post mit Link und kurzer Zusammenfassung, bei geeigneten Themen (z. B. „3 Fragen an Marion Bender") einen persönlichen LinkedIn-Post.
+- **Jede Podcast-Folge** liefert: 1 Audiogramm/Reel mit dem stärksten 30-Sekunden-Zitat (Instagram/Facebook, **Marions O-Ton**, als solcher gekennzeichnet), 1 LinkedIn-Textpost mit der zentralen These der Folge (**Werner als Verleger oder Verlag**, Marions Aussagen nur als gekennzeichnetes Zitat), 1 Story-Serie mit 3 Kernaussagen (gekennzeichnete Zitate).
+- **Jeder Blogartikel** liefert: 1 Instagram-Carousel mit den 3–5 Kernpunkten, 1 Facebook-Post mit Link und kurzer Zusammenfassung, bei geeigneten Themen (z. B. „3 Fragen an Marion Bender") einen persönlichen LinkedIn-Post. ⚠️ **Stimmen-Check:** „Persönlich" heißt auf Werners LinkedIn-Profil: Werner schreibt **über** das Interview, in seiner Stimme, und zitiert Marion – er schreibt nicht als Marion.
 - Dadurch lässt sich der in Abschnitt 8 vorgeschlagene Redaktionsplan **ohne zusätzlichen Produktionsaufwand** über weite Strecken aus bereits existierendem Podcast-/Blog-Material befüllen.
 
 ---
@@ -172,10 +219,10 @@ Aktuell werden Podcast (jeden Freitag neue Folge) und Blog (1–2×/Monat) **nic
 Facebook erreicht die reifste, kaufbereiteste Zielgruppe (35–65 Jahre), ist stark für **Community-Aufbau** (Gruppen für Leser:innen und Angehörige zum Austausch über die Buchthemen) und für **Shop-Traffic über Ads**. Basis ist das bestehende, bereits markengerecht eingerichtete Profil von Werner Zimmer ([facebook.com/wernerzimmer62](https://facebook.com/wernerzimmer62), 1.505 Follower, Bio schon auf Verlag/Buch/Podcast/Shop ausgerichtet, siehe Abschnitt 1.5). Für Ads wird ggf. zusätzlich eine **Facebook-Unternehmensseite „KopfHoch Verlag"** benötigt (Meta erlaubt klassische Werbeanzeigen meist nur über Seiten) – vor dem Aufbau prüfen, ob das bestehende Profil bereits im Meta-Werbeanzeigenmanager als Absender nutzbar ist. Mittelfristig sinnvoll: eine **geschlossene Community-Gruppe** „Aufstehen beginnt im Kopf – Austausch" für Leser:innen und Angehörige.
 
 ### 5.2 Content-Mix (3–4 Posts/Woche)
-- 1× Zitatkarte aus der „… beginnt im Kopf"-Reihe
-- 1× persönliche Geschichte/Lebensstation (Text + Foto)
-- 1× Community-Frage oder geteilter Leser-Kommentar (mit Einwilligung)
-- 1× Shop-/Leseprobe-CTA oder Hinweis auf eine Buchlesung (Vorträge sind Teil von Marion Benders separatem Redner:innen-Marketing und nicht Gegenstand dieses Konzepts)
+- 1× Zitatkarte aus der „… beginnt im Kopf"-Reihe *(Verlag, Zitat mit Quelle)*
+- 1× persönliche Geschichte/Lebensstation (Text + Foto) *(Marion – nur Buchauszug oder freigegebener Text, als ihr Wort gekennzeichnet)* ⚠️ **Stimmen-Check:** Ein frei formulierter Ich-Text auf Werners Profil wird als Werners Geschichte gelesen. Alternative: Werner-Impuls (Säule 7) in diesem Slot.
+- 1× Community-Frage oder geteilter Leser-Kommentar (mit Einwilligung) *(Werner)*
+- 1× Shop-/Leseprobe-CTA *(Verlag)* oder Hinweis auf eine Buchlesung (Vorträge sind Teil von Marion Benders separatem Redner:innen-Marketing und nicht Gegenstand dieses Konzepts)
 
 ### 5.3 Formate
 - Karussell-Posts mit Zitatserien
@@ -196,10 +243,10 @@ Facebook erreicht die reifste, kaufbereiteste Zielgruppe (35–65 Jahre), ist st
 Instagram ist der **Reichweiten- und Emotionsmotor** – visuelles Storytelling, Reels für neue Reichweite, Stories für tägliche Nähe. Basis ist das bestehende Profil von Werner Zimmer ([instagram.com/wernerzimmer62](https://instagram.com/wernerzimmer62), Digital-Creator-Profil, 2.736 Follower) – Bio, Link-Hub und Highlights („KopfHoch Verlag", „Buch" mit echtem Cover, „Tagesimpulse") sind bereits markengerecht eingerichtet, ebenso laufen bereits Reels zu passenden Themen (siehe Abschnitt 1.5). Die Aufgabe ist hier also **Ausbau statt Neuaufbau**: bestehende Highlights um „Leseprobe" ergänzen, das bereits gut performende Reel-Format (Top-Reel: 12,2 Tsd. Aufrufe) analysieren und als Vorlage für einen festen Redaktionsrhythmus nutzen (Abschnitt 8).
 
 ### 6.2 Content-Mix (5–6 Beiträge/Woche über Feed + Stories)
-- **Reels (2–3×/Woche):** kurze, ruhige Talking-Head-Clips zu einem „… beginnt im Kopf"-Thema, 15–30 Sekunden, Untertitel eingebrannt (Barrierefreiheit + Sound-off-Nutzung)
-- **Feed-Grafiken (2×/Woche):** Zitatkarten im einheitlichen Design (Schriftbild, Farben an Buchcover angelehnt)
-- **Stories (täglich, wenn möglich):** Alltag, Fragen-Sticker, Umfragen, Countdown zu Aktionen, Repost von Leser-Feedback
-- **Carousel (1×/Woche):** „5 Dinge, die mir in der Reha geholfen haben" – edukativer Mehrwert ohne Ratgeber-Ton
+- **Reels (2–3×/Woche):** kurze, ruhige Talking-Head-Clips, 15–30 Sekunden, Untertitel eingebrannt (Barrierefreiheit + Sound-off-Nutzung). ⚠️ **Stimmen-Check:** Wer vor der Kamera spricht, spricht in eigener Stimme: Marion zu einem „… beginnt im Kopf"-Thema, Werner zu seinen eigenen Impulsen (Säule 7). Werner spricht nicht Marions Texte ein.
+- **Feed-Grafiken (2×/Woche):** Zitatkarten im einheitlichen Design (Schriftbild, Farben an Buchcover angelehnt) *(Verlag; jedes Zitat mit Quelle)*
+- **Stories (täglich, wenn möglich):** Alltag, Fragen-Sticker, Umfragen, Countdown zu Aktionen, Repost von Leser-Feedback *(Werner; Aktionen als Verlag)*
+- **Carousel (1×/Woche):** edukativer Mehrwert ohne Ratgeber-Ton, z. B. Kernpunkte eines Blogartikels oder einer Podcastfolge. ⚠️ **Stimmen-Check (korrigiert):** Das frühere Beispiel „5 Dinge, die mir in der Reha geholfen haben" ist gestrichen. Es ist Marions Ich-Perspektive auf Werners Profil, und diese fünf Punkte sind nirgends belegt. Ein solches Carousel geht nur mit Inhalten, die Marion selbst liefert oder die wörtlich aus dem Buch stammen.
 
 ### 6.3 Hashtag- & Discovery-Strategie
 Mischung aus Nischenbegriffen (z. B. Querschnittlähmung, Rehabilitation) und Themen-Hashtags (Mutmacher, Veränderung, autobiografisch) – bewusst **keine** reißerischen Motivations-Hashtags, die im Widerspruch zur Markenstimme stünden.
@@ -221,6 +268,7 @@ Wichtige Abgrenzung: Marion Bender betreibt für ihre Tätigkeit als Rednerin be
 - Reha-Einrichtungen, Verbände, Bildungsträger, die das Buch Betroffenen/Angehörigen empfehlen
 
 ### 7.3 Content-Mix (2–3 Posts/Woche, textlastiger als Instagram)
+Hauptstimme auf LinkedIn ist **Werner als Verleger** (Ich-Form, sein Profil); Marion erscheint nur als gekennzeichnetes Zitat.
 - Verlags-/Autoren-Einblicke: kurze Auszüge aus Blog oder Podcast mit fachlichem Bezug (Resilienz, Veränderung, Umgang mit Rückschlägen)
 - Sachliche Vorstellung des Buchs und der weiteren Verlagstitel im Kontext betrieblicher Gesundheitsförderung
 - Kundenstimmen/Rezensionen (z. B. die Amazon-Bewertung aus dem Shop, korrekt zitiert)
@@ -233,17 +281,19 @@ LinkedIn → Sichtbarkeit bei HR-/Gesundheitsmanagement-Zielgruppe → Kontaktau
 
 ## 8. Redaktionsplan – Beispielwoche
 
+Stimme in Klammern: **W** = Werner, **M** = Marion (Originalmaterial, gekennzeichnet), **V** = KopfHoch Verlag.
+
 | Tag | Facebook | Instagram | LinkedIn |
 |---|---|---|---|
-| Mo | – | Story: Wochenimpuls | Blog-/Podcast-Auszug |
-| Di | Zitatkarte | Reel | – |
-| Mi | Community-Frage | Story: Umfrage | – |
-| Do | – | Carousel | Buch-/Verlagsthema mit HR-Bezug |
-| Fr | Lebensstation/Auszug | Reel | – |
-| Sa | – | Story: Repost Leser-Feedback | – |
-| So | Shop-/Leseprobe-CTA | Feed-Grafik | – |
+| Mo | – | Story: Wochenimpuls (W) | Blog-/Podcast-Auszug (W, Zitate M) |
+| Di | Zitatkarte (V) | Reel (W oder M) | – |
+| Mi | Community-Frage (W) | Story: Umfrage (W) | – |
+| Do | – | Carousel (V) | Buch-/Verlagsthema mit HR-Bezug (W als Verleger) |
+| Fr | Lebensstation/Auszug (M) | Reel: Podcast-Clip (M) | – |
+| Sa | – | Story: Repost Leser-Feedback (W) | – |
+| So | Shop-/Leseprobe-CTA (V) | Feed-Grafik (V) | – |
 
-Monatlich ergänzt um: 1 größere Aktion (z. B. Themenwoche „Hilfe annehmen"), 1 Live-Format (Instagram Live Q&A oder Facebook Live „Frag Marion"), 1 saisonaler Anlass (siehe Abschnitt 11).
+Monatlich ergänzt um: 1 größere Aktion (z. B. Themenwoche „Hilfe annehmen"), 1 Live-Format (Instagram Live Q&A oder Facebook Live „Frag Marion"), 1 saisonaler Anlass (siehe Abschnitt 11). ⚠️ **Stimmen-Check:** „Frag Marion" ist ein Marion-Format auf Werners Profil und liegt nah an ihrem Redner:innen-Marketing. Nur mit Marions Zusage; sonst als Werner-Format („Frag den Verleger") oder Verlagsformat planen (Abschnitt 17).
 
 ---
 
@@ -308,6 +358,7 @@ Da das Buchthema Querschnittlähmung, Mobbing und existenzielle Krisen berührt,
 - Keine medizinische oder therapeutische Beratung in Kommentaren geben.
 - Community-Guidelines für die geplante Facebook-Gruppe klar kommunizieren (respektvoller Umgang, keine Ferndiagnosen, kein Spam).
 - Wer moderiert, sollte kurz auf dieses Verhalten vorbereitet/geschult werden – idealerweise dieselbe Person, die auch die Website-Chatbot-Antworten kennt, damit die Reaktion konsistent ist.
+- ⚠️ **Stimmen-Check:** Kommentare und DMs auf Werners Profilen beantwortet Werner in eigenem Namen. Fragen, die sich direkt an Marion richten, werden nicht in ihrem Namen beantwortet, sondern an sie weitergegeben oder mit einem Hinweis wie „Ich gebe das an Marion weiter" beantwortet.
 - Eskalationsweg für ernste Anliegen (z. B. Presseanfragen, rechtliche Themen, Beschwerden): kontakt@kopfhoch-verlag.de bzw. Werner Zimmer als verantwortliche Person laut Impressum.
 
 ---
@@ -348,7 +399,7 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 - Facebook-Gruppe launchen (falls gewünscht)
 
 **Monat 3 – Vertiefung**
-- LinkedIn-Unternehmensseite aktiv bespielen, erste Podcast-/Blog-Repurposing-Posts veröffentlichen
+- LinkedIn-Unternehmensseite aktiv bespielen (nur falls die Prüfung in Monat 1 ergibt, dass es sie gibt oder eine angelegt wird; dort spricht dann der Verlag), erste Podcast-/Blog-Repurposing-Posts veröffentlichen
 - Erste Kampagne rund um einen Anlass (z. B. saisonal, siehe Abschnitt 11)
 - Auswertung der ersten 90 Tage, Anpassung des Redaktionsplans anhand echter Daten
 
@@ -364,3 +415,10 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 6. **Klärung „Menschen kaufen keine Tricks – 30 ehrliche Conversion-Hebel":** Wer ist Autor:in, welche Zielgruppe wird angesprochen? Der Titel passt inhaltlich nicht zum Mutmacher-Programm – bevor er auf Social Media beworben wird, sollte geklärt werden, ob er über einen eigenen (ggf. B2B-/LinkedIn-)Kanal statt über die Mutmacher-Kanäle vermarktet werden sollte.
 7. **Podcast-/Blog-Repurposing-Workflow festlegen:** Wer schneidet Audiogramme/Reels aus den Freitagsfolgen, wer erstellt die Carousel-Zusammenfassungen der Blogartikel (Abschnitt 4.2)? Ohne festen Verantwortlichen bleibt dieser größte kurzfristige Hebel ungenutzt.
 8. **Kursangebot beobachten:** Sobald die auf der Website angekündigten Online-Kurse konkret werden, sollten sie in die LinkedIn-Strategie (Abschnitt 7) und den 90-Tage-Fahrplan (Abschnitt 16) aufgenommen werden.
+9. **Autorschaft aller Titel festhalten:** Von wem sind „365 Tage Mut", „Mut, Freude & Sinn", „31 Strategien für mehr Selbstvertrauen" und „Menschen kaufen keine Tricks"? Davon hängt ab, wer sie in eigener Stimme empfehlen darf (Abschnitt 1.3).
+10. **Autorschaft der Blogartikel festhalten:** Wer schreibt welchen Artikel? Die Zweitverwertung richtet sich nach der Stimme des Originals (Abschnitt 1.4 und 4.2).
+11. **Freigabe für Marion-Material:** Welche Marion-Inhalte dürfen auf Werners Profilen erscheinen (Podcast-Clips, Buchzitate, Fotos, Alltag, Tiere) und muss Marion jeden Beitrag freigeben? Ohne diese Klärung bleiben Säule 2 und Teile von Säule 4 leer.
+12. **Abgrenzung zu Marions Redner:innen-Marketing:** Dürfen Bühnenfotos (Bestperformer in 1.6) und ein Live-Format „Frag Marion" (Abschnitt 8) über die Verlagskanäle laufen, oder gehören sie in ihr eigenes Konzept?
+13. **Säule 7 „Werners Impulse" bestätigen:** Soll Werners eigene Stimme als feste Säule in den Redaktionsplan? Gehören die bestehenden Reels und das Highlight „Tagesimpulse" bereits dazu?
+14. **Verlagsbeiträge auf Werners Profilen kennzeichnen:** Reicht eine Signatur („– KopfHoch Verlag") oder sollen Verlagsbeiträge mittelfristig auf eigene Unternehmensseiten wandern (verbunden mit Punkt 4)?
+15. **Shop-Adresse:** Das Dokument nennt den Shop unter marionbender.com (laut `book-knowledge.js`), das Impressum stammt von kopfhoch-verlag.de. Ist marionbender.com der Verlagsshop oder Marions persönliche Seite? Das entscheidet, ob Shop-Links Verlags- oder Marion-Absender tragen.
