@@ -12,6 +12,8 @@ Stand: 31.07.2026 · Rollen-Prüfung: 15.12.2026 · Entscheidungen eingearbeitet
 > 4. **Werners eigene Stimme** wird feste Content-Säule (Säule 7).
 > 5. **marionbender.com ist Marions persönliche Website**, nicht der Verlagsshop.
 >
+> 6. Marions Buch „Aufstehen beginnt im Kopf" und ihr Podcast dürfen vom Verlag **nur als Produkt** genannt werden: Titel, Cover, Shop- bzw. Podcast-Link, in der Verlagsstimme. Keine Zitate, kein Originalton, keine Fotos, keine Geschichte von Marion.
+>
 > Folge: Werner und der KopfHoch Verlag sind die einzigen Stimmen dieses Konzepts. Stellen, die dadurch entfallen, sind mit **✂️ Entfällt (16.12.)** markiert.
 
 **Abgrenzung:** Dieses Konzept behandelt ausschließlich die **Verlagsmarke KopfHoch Verlag** (Eigentümer: Werner Zimmer) und die Vermarktung der Bücher im eigenen Shop. Marion Bender ist die **Autorin** des Buchs „Aufstehen beginnt im Kopf"; Inhalte von ihr erscheinen auf den Verlagskanälen nicht (Entscheidung 16.12.2026). Sie hat für ihre Tätigkeit als **Rednerin** ein eigenes, separates Marketingkonzept. Vortragsbuchungen, Redner:innen-Positionierung und alles, was ihre persönliche Sprecherinnen-Marke betrifft, sind hier bewusst **nicht** Gegenstand; wo die frühere Fassung dieses Dokuments LinkedIn über eine Redner-Funnel-Logik begründet hatte, wurde das entsprechend korrigiert (siehe Abschnitt 7).
@@ -59,11 +61,11 @@ Der Shop verkauft **sieben Produkte** – deutlich mehr als nur das eine Buch, d
 - Zahlungsarten: „Direkt vom Verlag · Sichere Zahlung mit PayPal & Kreditkarte".
 - Social Proof im Shop: **★★★★½ 4,5 · 12 Rezensionen bei Amazon** (als Referenz nutzbar, aber nicht als Zitatquelle erfinden – nur mit Verlinkung/Screenshot der echten Amazon-Bewertung verwenden).
 - **Auffällig:** *„Menschen kaufen keine Tricks – 30 ehrliche Conversion-Hebel"* passt thematisch (Marketing/Conversion) nicht zum sonstigen Mutmacher-Programm. Autor ist **Werner Zimmer** (geklärt 16.12.2026). Offen bleibt, ob der Titel über die Mutmacher-Kanäle oder gezielt an ein Business-Publikum (z. B. LinkedIn) beworben wird (siehe Abschnitt 17).
-- **Autorschaft (geklärt 16.12.2026):** „Aufstehen beginnt im Kopf" (alle drei Formate) ist von Marion Bender. „365 Tage Mut", „Mut, Freude & Sinn", „31 Strategien für mehr Selbstvertrauen" und „Menschen kaufen keine Tricks" sind von **Werner Zimmer**. Werner darf seine eigenen Titel in eigener Stimme empfehlen. Marions Buch wird höchstens als Produkt in der Verlagsstimme genannt, ohne Zitate oder Inhalte von ihr (siehe offene Frage in Abschnitt 17).
+- **Autorschaft (geklärt 16.12.2026):** „Aufstehen beginnt im Kopf" (alle drei Formate) ist von Marion Bender. „365 Tage Mut", „Mut, Freude & Sinn", „31 Strategien für mehr Selbstvertrauen" und „Menschen kaufen keine Tricks" sind von **Werner Zimmer**. Werner darf seine eigenen Titel in eigener Stimme empfehlen. Marions Buch wird nur als Produkt in der Verlagsstimme genannt (Titel, Cover, Link), ohne Zitate oder Inhalte von ihr (Entscheidung 16.12.).
 - **Konsequenz für die Strategie:** Cross-Selling einbauen – z. B. „365 Tage Mut" als Tages-Content-Quelle für Instagram-Stories, „Mut, Freude & Sinn" als Arbeitsbuch-Workshop-Content, Bundle-Hinweis in Kaufabsicht-Posts statt nur Einzeltitel zu bewerben.
 
 ### 1.4 Content-Infrastruktur: Blog & Podcast (bislang ungenutzter Hebel für Social Media)
-- **Podcast „Aufstehen beginnt im Kopf – der Podcast"**, moderiert von Marion Bender, **jeden Freitag neue Folge** (ca. 26 Min., z. B. aktuell „Stark sein heißt nicht, nie zu fallen"). Verfügbar auf [Spotify](https://open.spotify.com/show/033oAz0gEGY1YvDkYTbrqY), [Apple Podcasts](https://podcasts.apple.com/podcast/id1896832945), [Amazon Music](https://music.amazon.de/podcasts/17ba5ab8-663e-4e23-9eed-1c85714c1e0e/) und RSS. ✂️ **Entfällt (16.12.):** Der Podcast wird von Marion moderiert. Audiogramme, Clips oder Zitate daraus erscheinen auf den Verlagskanälen nicht. Ob der Verlag neue Folgen zumindest mit Titel und Link ankündigt, ist offen (Abschnitt 17).
+- **Podcast „Aufstehen beginnt im Kopf – der Podcast"**, moderiert von Marion Bender, **jeden Freitag neue Folge** (ca. 26 Min., z. B. aktuell „Stark sein heißt nicht, nie zu fallen"). Verfügbar auf [Spotify](https://open.spotify.com/show/033oAz0gEGY1YvDkYTbrqY), [Apple Podcasts](https://podcasts.apple.com/podcast/id1896832945), [Amazon Music](https://music.amazon.de/podcasts/17ba5ab8-663e-4e23-9eed-1c85714c1e0e/) und RSS. ✂️ **Entfällt (16.12.):** Der Podcast wird von Marion moderiert. Audiogramme, Clips oder Zitate daraus erscheinen auf den Verlagskanälen nicht. Der Verlag darf neue Folgen als Produkt ankündigen: Folgentitel und Link, ohne Zitate oder Originalton (Entscheidung 16.12.).
 - **Blog** mit ca. 1–2 Artikeln/Monat, u. a.:
   - „Du hast es verstanden. Aber hast du schon etwas verändert?" (21.07.2026, Kategorie *Persönlichkeit & Veränderung*)
   - „3 Fragen an Marion Bender – was steckt wirklich hinter dem Buch?" (06.07.2026, Autorinnen-Interview)
@@ -168,7 +170,7 @@ Alle drei Kanäle sind **Werners persönliche Profile** (Abschnitt 1.5). Absende
 | 2. Ehrliche Lebensgeschichte | ✂️ **Entfällt (16.12.)** | Marions Geschichte. |
 | 3. Fragen statt Antworten | **Werner** | Werners Community auf Werners Profilen. |
 | 4. Hinter den Kulissen | **Werner** oder **Verlag** | Nur Verlagsalltag; Marions Alltag entfällt. |
-| 5. Shop & Leseprobe | **Verlag** | Werners Titel auch in Werners Stimme. |
+| 5. Shop & Leseprobe | **Verlag** | Werners Titel auch in Werners Stimme. Marions Buch und Podcast nur als Produkt (Titel, Cover, Link). |
 | 6. Blog-Repurposing | Stimme der Person, die den Artikel geschrieben hat; nur Werners Artikel oder Verlagshinweise | Podcast-Ausschnitte entfallen. |
 | 7. Werners Impulse | **Werner** | Bestätigt am 16.12.2026, Hauptsäule. |
 
@@ -185,7 +187,7 @@ Steckt gerade in einer Veränderungsphase fest (Jobverlust, Trennung, Krankheit,
 Kennt jemanden, der gerade eine schwere Zeit durchmacht, und sucht ein Buch als bedeutungsvolles, nicht kitschiges Geschenk. Reagiert auf Zitate, Leseproben, Rezensionen Dritter. Hauptplattform: **Facebook**, sekundär Instagram.
 
 **Persona C – „Berufliches Umfeld: HR/Unternehmen/Einrichtungen"**
-> ⚠️ **Offen seit 16.12.:** Persona C war auf Marions Buch zugeschnitten. Ob sie bleibt, hängt an Frage 16 in Abschnitt 17. Für Werners Titel („31 Strategien für mehr Selbstvertrauen", „Mut, Freude & Sinn") ist der Einsatz im betrieblichen Umfeld denkbar, aber hier nicht geprüft.
+> ⚠️ **Hinweis 16.12.:** Persona C war auf Marions Buch zugeschnitten. Sie bleibt, aber das Buch wird nur als Produkt vorgestellt, ohne Marions Geschichte als Verkaufsargument. Für Werners Titel („31 Strategien für mehr Selbstvertrauen", „Mut, Freude & Sinn") ist der Einsatz im betrieblichen Umfeld denkbar, aber hier nicht geprüft.
 
 Personalabteilungen, Gesundheitsmanagement, Reha-Einrichtungen, Selbsthilfegruppen, Schulen, die das Buch als Impuls für Resilienz-, Gesundheits- oder Inklusionsthemen einsetzen möchten – z. B. als Mengenbestellung für Mitarbeitende, als Give-away bei Gesundheitstagen oder als Empfehlung an Betroffene/Angehörige. Hauptplattform: **LinkedIn**. Ziel ist hier der **Buchverkauf im Shop** (auch in größerer Stückzahl), nicht die Buchung von Vorträgen – Letzteres läuft über Marion Benders eigenes Redner:innen-Marketing und ist nicht Teil dieses Konzepts.
 
@@ -210,7 +212,7 @@ Die von der Website selbst kommunizierte Markenphilosophie **Ankommen → Halt f
 | Stufe | Bedeutung für die Zielgruppe | Passende Content-Säule | Passendes Produkt |
 |---|---|---|---|
 | Ankommen | Sich gesehen fühlen in der aktuellen Krise/Veränderung | Werners Impulse, Fragen statt Antworten | Leseprobe (kostenlos) |
-| Halt finden | Erste Orientierung, wissen dass man nicht allein ist | Werners Impulse, Blog-Repurposing | 31 Strategien für mehr Selbstvertrauen; Hauptbuch nur als Verlagsprodukt (offen, Abschnitt 17) |
+| Halt finden | Erste Orientierung, wissen dass man nicht allein ist | Werners Impulse, Blog-Repurposing | 31 Strategien für mehr Selbstvertrauen; „Aufstehen beginnt im Kopf" nur als Verlagsprodukt |
 | Kraft sammeln | Aktiv an sich arbeiten, tägliche Impulse | Blog-Repurposing, Carousel-Tipps | 365 Tage Mut, Mut/Freude/Sinn-Arbeitsbuch |
 | Weitergehen | Rückfälle abfedern, dranbleiben, weitererzählen | Community-Posts, Erfolge von Leser:innen | Bundle, künftige Kurse |
 
@@ -433,7 +435,7 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 13. ~~Säule 7 „Werners Impulse"~~ → **bestätigt 16.12.**
 14. **Verlagsbeiträge auf Werners Profilen kennzeichnen:** Reicht eine Signatur („– KopfHoch Verlag") oder sollen Verlagsbeiträge mittelfristig auf eigene Unternehmensseiten wandern (verbunden mit Punkt 4)?
 15. ~~Shop-Adresse~~ → **geklärt 16.12.:** marionbender.com ist Marions persönliche Website; Verlagsshop ist kopfhoch-verlag.de.
-16. **Marions Buch und Podcast als Verlagsprodukte:** Darf der Verlag „Aufstehen beginnt im Kopf" und den Podcast überhaupt noch nennen (Titel, Cover, Link, ohne Zitate oder Inhalte von Marion)? Davon hängen Säule 5, Persona C und die Leseprobe ab.
+16. ~~Marions Buch und Podcast als Verlagsprodukte~~ → **geklärt 16.12.:** nur als Produkt nennen (Titel, Cover, Link), ohne Inhalte von Marion.
 17. **Leseprobe und Buchberater-Chatbot verlagern?** Laut `book-knowledge.js` laufen Leseprobe-Formular, Datenschutzerklärung und Chatbot über marionbender.com, also Marions persönliche Website. Der Funnel (Abschnitt 10) führt damit auf ihre Seite. Außerdem ist die Leseprobe das erste Kapitel von Marions Buch. Klären, ob es eine Verlags-Leseprobe (z. B. aus einem von Werners Titeln) auf kopfhoch-verlag.de geben soll.
-18. **Bestehende Profile:** Die LinkedIn-Headline nennt „Aufstehen beginnt im Kopf – Marion Bender", das Instagram-Highlight „Buch" zeigt ihr Cover. Anpassen, sobald Punkt 16 entschieden ist.
+18. **Bestehende Profile:** Die LinkedIn-Headline nennt „Aufstehen beginnt im Kopf – Marion Bender", das Instagram-Highlight „Buch" zeigt ihr Cover. Als reine Produktnennung zulässig (Punkt 16); prüfen, ob die Formulierung so bleiben soll.
 19. **Lücke beim Bestperformer:** Die bisher stärksten Beiträge (Bühnenfoto, Podcast-Teaser) waren Marion-Inhalte. Nach Monat 1 prüfen, ob Werners Formate diese Reichweite auffangen.
