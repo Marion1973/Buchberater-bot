@@ -340,7 +340,7 @@ E-Mail-Nurturing (Klaviyo) + Buchberater-Chatbot auf der Website
 Kauf im Verlagsshop (kopfhoch-verlag.de)
 ```
 
-Der Buchberater-Chatbot ist ein einzigartiger Zwischenschritt: Social-Media-Traffic sollte gezielt auf die Chatbot-Seite geleitet werden („Finde in 2 Minuten heraus, ob das Buch zu deiner Situation passt"), da der Bot Streuverluste reduziert und unentschlossene Besucher:innen persönlich abholt, bevor sie kaufen oder die Leseprobe anfordern.
+Leseprobe-Formular und Chatbot werden auf **kopfhoch-verlag.de** verlinkt, nicht auf marionbender.com (Marions persönliche Website, Entscheidung 16.12.). Der Buchberater-Chatbot ist ein einzigartiger Zwischenschritt: Social-Media-Traffic sollte gezielt auf die Chatbot-Seite geleitet werden („Finde in 2 Minuten heraus, ob das Buch zu deiner Situation passt"), da der Bot Streuverluste reduziert und unentschlossene Besucher:innen persönlich abholt, bevor sie kaufen oder die Leseprobe anfordern.
 
 ---
 
@@ -378,7 +378,7 @@ Da das Buchthema Querschnittlähmung, Mobbing und existenzielle Krisen berührt,
 
 ## 14. Rechtliches & Datenschutz
 
-- Bei jeder Lead-Ads-/Formular-Kampagne: ausdrückliche Einwilligung wie im bestehenden Leseprobe-Formular, Verweis auf die Datenschutzerklärung (`https://marionbender.com/datenschutzerklaerung/`).
+- Bei jeder Lead-Ads-/Formular-Kampagne: ausdrückliche Einwilligung wie im bestehenden Leseprobe-Formular, Verweis auf die Datenschutzerklärung der Seite, auf der das Formular liegt. Für die Verlagskanäle ist das kopfhoch-verlag.de; die bisher genannte `https://marionbender.com/datenschutzerklaerung/` gehört zu Marions persönlicher Website.
 - Nie zusichern, dass Daten „nicht weitergegeben" werden – bei Rückfragen sachlich auf die eingesetzten Dienste verweisen (Klaviyo für E-Mail, ggf. Meta/LinkedIn für Ads-Tracking).
 - Für Facebook/Instagram-Ads mit Pixel/Custom Audiences: Cookie-Consent auf der Website prüfen, bevor Retargeting live geschaltet wird.
 - Bildrechte bei Kooperationen/Reposts von Leser:innen vorher schriftlich klären.
@@ -436,6 +436,6 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 14. **Verlagsbeiträge auf Werners Profilen kennzeichnen:** Reicht eine Signatur („– KopfHoch Verlag") oder sollen Verlagsbeiträge mittelfristig auf eigene Unternehmensseiten wandern (verbunden mit Punkt 4)?
 15. ~~Shop-Adresse~~ → **geklärt 16.12.:** marionbender.com ist Marions persönliche Website; Verlagsshop ist kopfhoch-verlag.de.
 16. ~~Marions Buch und Podcast als Verlagsprodukte~~ → **geklärt 16.12.:** nur als Produkt nennen (Titel, Cover, Link), ohne Inhalte von Marion.
-17. **Leseprobe und Buchberater-Chatbot verlagern?** Laut `book-knowledge.js` laufen Leseprobe-Formular, Datenschutzerklärung und Chatbot über marionbender.com, also Marions persönliche Website. Der Funnel (Abschnitt 10) führt damit auf ihre Seite. Außerdem ist die Leseprobe das erste Kapitel von Marions Buch. Klären, ob es eine Verlags-Leseprobe (z. B. aus einem von Werners Titeln) auf kopfhoch-verlag.de geben soll.
+17. ~~Leseprobe und Chatbot verlagern?~~ → **geklärt 16.12.:** Leseprobe und Buchberater-Chatbot gibt es auch auf kopfhoch-verlag.de. Der Funnel (Abschnitt 10) verlinkt ausschließlich dorthin, nicht auf marionbender.com. Die Leseprobe zu Marions Buch wird als Produkt beworben (Punkt 16).
 18. **Bestehende Profile:** Die LinkedIn-Headline nennt „Aufstehen beginnt im Kopf – Marion Bender", das Instagram-Highlight „Buch" zeigt ihr Cover. Als reine Produktnennung zulässig (Punkt 16); prüfen, ob die Formulierung so bleiben soll.
 19. **Lücke beim Bestperformer:** Die bisher stärksten Beiträge (Bühnenfoto, Podcast-Teaser) waren Marion-Inhalte. Nach Monat 1 prüfen, ob Werners Formate diese Reichweite auffangen.
