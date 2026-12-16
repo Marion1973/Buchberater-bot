@@ -1,7 +1,7 @@
 # Social-Media-Marketingkonzept KopfHoch Verlag
 ### Facebook · Instagram · LinkedIn – Vermarktung der Bücher im Verlagsshop (kopfhoch-verlag.de)
 
-Stand: 31.07.2026 · Rollen-Prüfung: 15.12.2026 · Entscheidungen eingearbeitet: 16.12.2026 (Kennzahlen und Kanaldaten unverändert vom 31.07.2026)
+Stand: 31.07.2026 · Rollen-Prüfung: 15.12.2026 · Entscheidungen eingearbeitet: 16.12.2026 · Instagram-Insights Dezember: Abschnitt 1.7 (Kennzahlen und Kanaldaten unverändert vom 31.07.2026)
 
 > **Rollen-Prüfung (15.12.2026):** Dieses Dokument wurde darauf geprüft, **wer** in jedem Kanal und jeder Content-Säule spricht: **Werner** (eigene Stimme), **Marion** (eigene Stimme) oder **KopfHoch Verlag** (Verlagskommunikation). Die verbindliche Zuordnung steht im neuen **Abschnitt 2a**. Stellen, an denen sich Stimmen bisher vermischt haben, sind mit **⚠️ Stimmen-Check** markiert und korrigiert oder als offene Frage in Abschnitt 17 übernommen. Es wurden keine neuen Fakten, Zahlen oder biografischen Angaben ergänzt.
 >
@@ -115,6 +115,43 @@ Diese Kanäle sollten außerdem im Footer/Header der Website verlinkt werden, so
 **Konsequenz:** Die klar markenbezogenen Beiträge performen sichtbar besser als die generischen Alltagsfotos – das bestätigt die Content-Säulen 1–2 („… beginnt im Kopf"-Reihe, ehrliche Lebensgeschichte) und 6 (Podcast-Repurposing) als die vielversprechendsten Formate und liefert ein starkes Argument, den Redaktionsplan (Abschnitt 8) konsequent statt ad hoc umzusetzen.
 
 ---
+
+### 1.7 Instagram-Insights 16.11.–15.12.2026 (Ausgangsbasis für den Prüfpunkt nach Monat 1)
+
+**Belegt (Screenshots Instagram-Dashboard, 30 Tage bis 15.12.2026):**
+
+| Kennzahl | Wert | Vergleich |
+|---|---|---|
+| Aufrufe | 6.479 | +109,3 % ggü. Vorperiode |
+| Betrachter | 1.659 | +67,1 % |
+| Follower | 2.506 | -3,7 %; am 31.07.2026 waren es 2.736 |
+| Netto-Follower | **-90** | Juli-Zeitraum: -33 |
+| Zielgruppe Geschlecht | 52,8 % Frauen, 47,2 % Männer | |
+| Zielgruppe Alter | 35+ zusammen 64,2 % (35–44: 17,9 %, 45–54: 16,7 %, 55–64: 21,2 %, 65+: 8,4 %); unter 35: 35,7 % | größte Gruppe 55–64 |
+
+Die zwölf aufrufstärksten Beiträge im Zeitraum kommen zusammen auf 3.553 Aufrufe, 47 Likes, 3 Kommentare und 0 Reposts. Das sind rund **1,3 Likes pro 100 Aufrufe** und **0,25 Kommentare pro Beitrag**. Spitzenreiter ist „Du würde…" (3.12., 438 Aufrufe). Die meisten Interaktionen hat „Stark s…" (302 Aufrufe, 11 Likes, 1 Kommentar).
+
+**Beobachtung (nur aus Vorschaubildern und abgeschnittenen Titeln, nicht im Detail geprüft):**
+- Das Vorschaubild von Platz 1 („Du würde…") und von „Stark s…" zeigt nach Marion-Material aus. „Stark s…" trägt zudem einen Podcast-Hinweis.
+- Mehrere von Werners Videos scheinen Marions Geschichte zu erzählen: Eine Einblendung lautet „Marion's schräge Weihnachtsgeschichte" („Glühwein d…"), eine andere „Einen Rollstuhl mit dem Mund" („Das hie…").
+- Zwischen den Impulsen laufen Orts- und Alltagsbeiträge (z. B. „Calpe leu…", „Glühwein d…").
+- Die sichtbaren Titelanfänge sind oft allgemein („Diese Woc…", „Das be…", „Das hie…", „Teil 3 von…").
+
+⚠️ **Stimmen-Check:** Erzählt Werner Marions Geschichte, widerspricht das der Entscheidung vom 16.12. (Abschnitt 2a). Solche Videos laufen künftig nicht mehr, auch wenn sie bisher gut funktioniert haben.
+
+**Hypothesen (nicht belegt, nach Monat 1 zu prüfen):**
+- **H1 Wechselhafte Inhalte kosten Follower.** Mehr Aufrufe bei gleichzeitig -90 Followern deutet darauf hin, dass neue Menschen zwar zusehen, aber Bestandsfollower abspringen. Ein möglicher Grund ist der Wechsel zwischen Impulsen, Ortsbildern, Verlagswerbung und Marion-Inhalten.
+- **H2 Impulse ohne Frage oder Reibung bringen keine Kommentare.** Fast alle Beiträge haben 0 Kommentare. Ein Impuls, der nur feststellt, lässt nichts zu antworten.
+- **H3 Schwache erste Zeile.** Allgemeine Einstiege kosten in den ersten Sekunden Zuschauer und damit Reichweite.
+- **H4 Die Zielgruppe ist älter als der Ton mancher Formate.** Fast zwei Drittel sind über 35, die größte Gruppe ist 55–64. Themen aus dieser Lebensphase könnten stärker ziehen.
+
+**Konsequenzen für Content und Formate** (umgesetzt in 6.2, 8 und 16):
+1. **Feste Serien statt Mischung** (gegen H1): zwei bis drei wiederkehrende Werner-Formate mit gleichem Aufbau und gleichem Titelmuster. Orts- und Alltagsbilder nur, wenn sie einen Impuls tragen.
+2. **Jeder Impuls endet mit einer konkreten Frage oder einer Reibungsthese** (gegen H2), z. B. eine Entweder-oder-Frage oder ein Satz, dem man widersprechen kann. Kein „Was denkst du?".
+3. **Erste Zeile und erste Sekunde zuerst schreiben** (gegen H3): Die These steht im Titel und wird in der ersten Sekunde gesprochen und eingeblendet.
+4. **Themen für 45+** (gegen H4): Alltag, Beruf, Familie, Veränderung und Neuanfang aus Werners Blick, ohne Coach-Sprache.
+5. **Folgen-Hinweis am Ende** jedes Reels, kurz und in Werners Ton.
+6. **Nichts von Marion** und keine Nacherzählung ihrer Geschichte (Entscheidung 16.12.). Marions Buch und Podcast nur als Produkt (Titel, Cover, Link).
 
 ## 2. Gemeinsame Leitplanken (gelten für alle drei Stimmen)
 
@@ -256,9 +293,9 @@ Facebook erreicht die reifste, kaufbereiteste Zielgruppe (35–65 Jahre), ist st
 Instagram ist der **Reichweiten- und Emotionsmotor** – visuelles Storytelling, Reels für neue Reichweite, Stories für tägliche Nähe. Basis ist das bestehende Profil von Werner Zimmer ([instagram.com/wernerzimmer62](https://instagram.com/wernerzimmer62), Digital-Creator-Profil, 2.736 Follower) – Bio, Link-Hub und Highlights („KopfHoch Verlag", „Buch" mit echtem Cover, „Tagesimpulse") sind bereits markengerecht eingerichtet, ebenso laufen bereits Reels zu passenden Themen (siehe Abschnitt 1.5). Die Aufgabe ist hier also **Ausbau statt Neuaufbau**: bestehende Highlights um „Leseprobe" ergänzen, das bereits gut performende Reel-Format (Top-Reel: 12,2 Tsd. Aufrufe) analysieren und als Vorlage für einen festen Redaktionsrhythmus nutzen (Abschnitt 8).
 
 ### 6.2 Content-Mix (5–6 Beiträge/Woche über Feed + Stories)
-- **Reels (2–3×/Woche):** kurze Talking-Head-Clips von **Werner** zu seinen Impulsen (Säule 7), 15–30 Sekunden, Untertitel eingebrannt (Barrierefreiheit + Sound-off-Nutzung). Das Top-Reel (12,2 Tsd. Aufrufe) ist die erste Vorlage, falls es ein Werner-Format ist.
+- **Reels (2–3×/Woche):** kurze Talking-Head-Clips von **Werner** zu seinen Impulsen (Säule 7), 15–30 Sekunden, Untertitel eingebrannt (Barrierefreiheit + Sound-off-Nutzung). Das Top-Reel (12,2 Tsd. Aufrufe) ist die erste Vorlage, falls es ein Werner-Format ist. Aufbau nach 1.7: These in Titel und erster Sekunde, ein Gedanke, Schluss mit Frage oder Reibungsthese, kurzer Folgen-Hinweis. Feste Serien mit wiedererkennbarem Titelmuster statt Einzelstücke.
 - **Feed-Grafiken (2×/Woche):** Zitatkarten aus Werners Impulsen und Titeln im einheitlichen Design *(Werner oder Verlag; jedes Buchzitat mit Quelle)*
-- **Stories (täglich, wenn möglich):** Alltag, Fragen-Sticker, Umfragen, Countdown zu Aktionen, Repost von Leser-Feedback *(Werner; Aktionen als Verlag)*
+- **Stories (täglich, wenn möglich):** Alltag (Orts- und Alltagsbilder gehören in Stories, nicht in den Feed, siehe 1.7 H1), Fragen-Sticker, Umfragen, Countdown zu Aktionen, Repost von Leser-Feedback *(Werner; Aktionen als Verlag)*
 - **Carousel (1×/Woche):** edukativer Mehrwert ohne Ratgeber-Ton, z. B. Kernpunkte eines Blogartikels von Werner oder aus einem seiner Titel. Das frühere Beispiel „5 Dinge, die mir in der Reha geholfen haben" ist gestrichen.
 
 ### 6.3 Hashtag- & Discovery-Strategie
@@ -390,21 +427,34 @@ Da das Buchthema Querschnittlähmung, Mobbing und existenzielle Krisen berührt,
 | Plattform | Follower-Baseline (31.07.2026) | Aufrufe (28/30 Tage) | Netto-Follower-Trend | Primäre KPI | Sekundäre KPI |
 |---|---|---|---|---|---|
 | Facebook | 1.505 | 8.235 (+63 %) | +19 (Tempo -56 %) | Klicks zur Leseprobe/Shop | Gruppenwachstum, Engagement-Rate |
-| Instagram | 2.736 | 3.426 | **-33** | Reichweite/Profilbesuche über Reels, Netto-Follower zurück ins Positive bringen | Story-Interaktionen, Leseprobe-Klicks |
+| Instagram | 2.736 (Juli) · **2.506 (15.12.)** | 3.426 (Juli) · **6.479 (16.11.–15.12.)** | -33 (Juli) · **-90 (16.11.–15.12.)** | Reichweite/Profilbesuche über Reels, Netto-Follower zurück ins Positive bringen | Story-Interaktionen, Leseprobe-Klicks |
 | LinkedIn | 793 | – (noch zu erheben) | – (noch zu erheben) | Klicks zum Shop / Kontaktaufnahmen von Persona C (HR/Unternehmen) | Post-Impressionen, Kommentare, Mengenbestellungen |
 
-Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite, Klicks zur Website, Leseprobe-Anmeldungen (Klaviyo), Shop-Conversions (falls per Analytics zuordenbar). **Prioritäres Ziel für Monat 1:** den negativen Netto-Follower-Trend auf Instagram (-33/30 Tage) stoppen, siehe Abschnitt 1.6. Für LinkedIn liegen noch keine Insights-Screenshots vor – dort sollten Aufrufe und Netto-Follower-Trend nachgetragen werden, sobald verfügbar.
+Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite, Klicks zur Website, Leseprobe-Anmeldungen (Klaviyo), Shop-Conversions (falls per Analytics zuordenbar). **Prioritäres Ziel für Monat 1:** den negativen Netto-Follower-Trend auf Instagram stoppen (zuletzt -90 in 30 Tagen, siehe Abschnitt 1.7).
+
+**Prüfpunkt nach Monat 1 – Instagram** (Ausgangsbasis 16.11.–15.12.2026, Zielwerte sind Vorschläge, keine Prognose):
+
+| Kennzahl | Ausgangsbasis | Zielwert Monat 1 (Vorschlag) | prüft Hypothese |
+|---|---|---|---|
+| Netto-Follower (30 Tage) | -90 | ≥ 0 | H1 |
+| Kommentare pro Beitrag | 0,25 | ≥ 1 | H2 |
+| Likes pro 100 Aufrufe | 1,3 | ≥ 2 | H2, H3 |
+| Aufrufe (30 Tage) | 6.479 | halten, trotz Wegfall der Marion-Inhalte | H3, Lücke aus 17.19 |
+| Anteil Beiträge mit fester Serie | nicht erhoben | ≥ 80 % | H1 |
+
+Gemessen wird mit demselben Dashboard und demselben 30-Tage-Fenster, damit die Werte vergleichbar sind. Für LinkedIn liegen noch keine Insights-Screenshots vor – dort sollten Aufrufe und Netto-Follower-Trend nachgetragen werden, sobald verfügbar.
 
 ---
 
 ## 16. 90-Tage-Fahrplan
 
 **Monat 1 – Fundament**
-- **Priorität:** negativen Instagram-Netto-Follower-Trend (-33/30 Tage, siehe 1.6) stoppen – Content konsequent auf die Content-Säulen ausrichten statt private Alltagsfotos zu mischen, „Folgen"-CTA in Reels einbauen
+- **Priorität:** negativen Instagram-Netto-Follower-Trend (zuletzt -90/30 Tage, siehe 1.7) stoppen – zwei bis drei feste Werner-Serien festlegen, jeder Impuls mit Frage oder Reibungsthese, starke erste Zeile, Folgen-Hinweis; Alltagsbilder nur noch in Stories
+- Videos, in denen Werner Marions Geschichte erzählt, nicht mehr veröffentlichen (Entscheidung 16.12.)
 - Redaktionsplan starten, Design-Vorlagen (Zitatkarten, Reel-Intro) erstellen – im bereits etablierten Look der bestehenden Profile
 - Bestehendes Top-Reel (12,2 Tsd. Aufrufe) auswerten (das Bühnenfoto mit Marion entfällt, Entscheidung 16.12.), um Hook/Format für neue Beiträge abzuleiten; Instagram-Highlights um „Leseprobe" ergänzen; Link-Hub `werner62.bio.link` auf Aktualität prüfen
 - Prüfen, ob hinter der „KopfHoch-Verlag"-Verknüpfung auf LinkedIn bereits eine Unternehmensseite steht; Entscheidung Personal-Profil vs. zusätzliche dedizierte Verlagsseiten treffen (Abschnitt 1.5)
-- Erste Content-Säule „… beginnt im Kopf" produzieren (10–15 Assets als Vorrat)
+- Vorrat für Säule 7 „Werners Impulse" produzieren (10–15 Beiträge in den festen Serien)
 
 **Monat 2 – Wachstum**
 - Reels-Frequenz erhöhen, erste Kooperationen anfragen (Reha/Selbsthilfe)
@@ -414,7 +464,7 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 **Monat 3 – Vertiefung**
 - LinkedIn-Unternehmensseite aktiv bespielen (nur falls die Prüfung in Monat 1 ergibt, dass es sie gibt oder eine angelegt wird; dort spricht dann der Verlag), erste Podcast-/Blog-Repurposing-Posts veröffentlichen
 - Erste Kampagne rund um einen Anlass (z. B. saisonal, siehe Abschnitt 11)
-- Auswertung der ersten 90 Tage, Anpassung des Redaktionsplans anhand echter Daten
+- Prüfpunkt-Tabelle aus Abschnitt 15 nach jedem Monat ausfüllen; Auswertung der ersten 90 Tage, Anpassung des Redaktionsplans anhand echter Daten
 
 ---
 
@@ -438,4 +488,5 @@ Monatliches Reporting: Follower-Wachstum gegenüber obiger Baseline, Reichweite,
 16. ~~Marions Buch und Podcast als Verlagsprodukte~~ → **geklärt 16.12.:** nur als Produkt nennen (Titel, Cover, Link), ohne Inhalte von Marion.
 17. ~~Leseprobe und Chatbot verlagern?~~ → **geklärt 16.12.:** Leseprobe und Buchberater-Chatbot gibt es auch auf kopfhoch-verlag.de. Der Funnel (Abschnitt 10) verlinkt ausschließlich dorthin, nicht auf marionbender.com. Die Leseprobe zu Marions Buch wird als Produkt beworben (Punkt 16).
 18. **Bestehende Profile:** Die LinkedIn-Headline nennt „Aufstehen beginnt im Kopf – Marion Bender", das Instagram-Highlight „Buch" zeigt ihr Cover. Als reine Produktnennung zulässig (Punkt 16); prüfen, ob die Formulierung so bleiben soll.
-19. **Lücke beim Bestperformer:** Die bisher stärksten Beiträge (Bühnenfoto, Podcast-Teaser) waren Marion-Inhalte. Nach Monat 1 prüfen, ob Werners Formate diese Reichweite auffangen.
+19. **Lücke beim Bestperformer:** Auch im Zeitraum 16.11.–15.12. lagen Beiträge mit Marion-Material vorn (Abschnitt 1.7). Mit dem Prüfpunkt nach Monat 1 (Abschnitt 15) messen, ob Werners Serien die Reichweite halten.
+20. **Bestehende Beiträge mit Marion-Bezug:** Sollen ältere Beiträge, in denen Werner Marions Geschichte erzählt, archiviert werden oder stehen bleiben? Neue entstehen nicht mehr.
